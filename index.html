@@ -1178,7 +1178,7 @@
       border: 1.5px solid var(--g200);
       border-top: none;
       border-radius: 0 0 var(--r) var(--r);
-      max-height: 250px;
+      max-height: 380px;
       overflow-y: auto;
       z-index: 1000;
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -1311,7 +1311,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      gap: 12px;
       padding: 9px 12px;
       background: var(--white);
       border: 1.5px solid var(--g200);
@@ -1323,6 +1323,15 @@
       transition: all 0.15s;
       width: 100%;
       margin-bottom: 2px;
+      min-width: 0;
+    }
+
+    .client-loc-option-btn span:first-child {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      flex: 1;
+      min-width: 0;
     }
 
     .client-loc-option-btn:hover {
@@ -1336,9 +1345,11 @@
       font-weight: 700;
       color: var(--g400);
       background: var(--g100);
-      padding: 3px 9px;
+      padding: 4px 10px;
       border-radius: 99px;
       transition: all 0.15s;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .client-loc-option-btn:hover .select-badge {
@@ -1634,179 +1645,6 @@
       text-align: right;
     }
 
-    /* Confirm order modal custom styles */
-    #mo-conf .modal {
-      width: 460px !important;
-      border-radius: var(--rl);
-      display: flex;
-      flex-direction: column;
-      max-height: 92vh;
-    }
-    
-    #mo-conf .sum-box {
-      background: var(--g50);
-      border: 1px solid var(--g200);
-      border-radius: var(--r);
-      overflow: hidden;
-      margin-bottom: 12px;
-    }
-    
-    #mo-conf .sum-row {
-      display: flex;
-      justify-content: space-between;
-      padding: 8px 12px;
-      border-bottom: 1px solid var(--g100);
-      font-size: 12.5px;
-    }
-    
-    #mo-conf .sum-row:last-child {
-      border-bottom: none;
-    }
-    
-    #mo-conf .sum-row.bold {
-      font-weight: 700;
-      background: var(--g50);
-      font-size: 13.5px;
-    }
-    
-    #mo-conf .flbl {
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .04em;
-      color: var(--g400);
-      padding-top: 4px;
-      width: auto;
-      flex-shrink: 0;
-    }
-    
-    #mo-conf .tipo-row, #mo-conf .pago-row {
-      display: flex;
-      gap: 8px;
-      margin-top: 6px;
-    }
-    
-    #mo-conf .tbtn, #mo-conf .pbtn {
-      flex: 1;
-      padding: 10px 8px;
-      border: 2px solid var(--g200);
-      background: #fff;
-      border-radius: var(--r);
-      font-size: 11px;
-      font-weight: 600;
-      cursor: pointer;
-      color: var(--g600);
-      text-align: center;
-      transition: all .12s;
-      line-height: 1.4;
-    }
-    
-    #mo-conf .tbtn:hover, #mo-conf .pbtn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    
-    #mo-conf .tbtn.sel, #mo-conf .pbtn.sel {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-      box-shadow: 0 2px 8px rgba(110, 89, 238, 0.2);
-    }
-    
-    #mo-conf .mp-medio-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 6px;
-    }
-    
-    #mo-conf .medio-btn {
-      padding: 6px 12px;
-      border: 1.5px solid var(--g200);
-      border-radius: var(--r);
-      font-size: 11px;
-      font-weight: 600;
-      cursor: pointer;
-      background: #fff;
-      color: var(--g600);
-      transition: all .12s;
-    }
-    
-    #mo-conf .medio-btn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    
-    #mo-conf .medio-btn.sel {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-    }
-    
-    #mo-conf .tot-box {
-      background: var(--green-s);
-      border: 1px solid rgba(76, 175, 80, 0.2);
-      border-radius: var(--r);
-      padding: 10px 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: 14px;
-    }
-    
-    #mo-conf .tot-lbl {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--green-d);
-    }
-    
-    #mo-conf .tot-val {
-      font-size: 19px;
-      font-weight: 700;
-      color: var(--green-d);
-    }
-    
-    #mo-conf .btn {
-      padding: 8px 18px;
-      border-radius: var(--r);
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      border: none;
-      transition: all .12s;
-      white-space: nowrap;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-    
-    #mo-conf .btn-sec {
-      background: var(--g100);
-      color: var(--g800);
-      border: 1px solid var(--g200);
-    }
-    
-    #mo-conf .btn-sec:hover {
-      background: var(--g200);
-    }
-    
-    #mo-conf .btn-suc {
-      background: var(--green);
-      color: #fff;
-    }
-    
-    #mo-conf .btn-suc:hover {
-      background: var(--green-d);
-    }
-    
-    #mo-conf .mfoot {
-      padding: 14px 24px;
-      border-top: 1px solid var(--g100);
-      display: flex;
-      justify-content: flex-end;
-      gap: 12px;
-      flex-shrink: 0;
-    }
 
     /* Success order modal custom styles */
     #mo-ok .modal {
@@ -1860,9 +1698,9 @@
 
   <div class="page-body">
 
-    <!-- LEFT SIDEBAR — CLIENT INFO & SELECTION -->
+    <!-- LEFT SIDEBAR - CLIENT INFO & SELECTION -->
     <div class="client-col">
-      <div class="client-section-title">Cliente y Facturación</div>
+      <div class="client-section-title">Cliente</div>
 
 
 
@@ -1884,7 +1722,7 @@
           <div class="client-card-val" id="m-listaprecio" style="color: var(--accent); font-weight: 700;"></div>
         </div>
         <div class="client-card-cell">
-          <div class="client-card-lbl">Zona · Info</div>
+          <div class="client-card-lbl">Zona</div>
           <div class="client-card-val" id="m-extra"></div>
         </div>
       </div>
@@ -1924,7 +1762,7 @@
         </div>
 
         <!-- Buscador de Cliente y Botón Crear -->
-        <div style="display: flex; flex-direction: row; align-items: center; gap: 8px; width: 440px; max-width: 100%;">
+        <div style="display: flex; flex-direction: row; align-items: center; gap: 8px; width: 700px; max-width: 100%;">
           <div class="client-search-wrap" style="position: relative; flex: 1;">
             <span class="client-search-icon" id="client-search-icon">🔍</span>
             <input type="text" id="client-search-input" class="client-search-input" placeholder="Buscar cliente..."
@@ -1965,13 +1803,17 @@
 
     </div><!-- /order-col -->
 
-    <!-- RIGHT — PRODUCT SEARCH -->
+    <!-- RIGHT - PRODUCT SEARCH -->
     <div class="search-col">
       <div class="search-hdr">
-        <h3>Agregar producto</h3>
-        <div class="search-input-wrap">
+        <!-- Main title: Client details (canal + subcanal + lista) -->
+        <h3 id="client-pricing-info" style="font-size: 13.5px; font-weight: 700; color: var(--g800); margin-bottom: 10px; min-height: 20px;">
+          <span style="color: var(--g400); font-style: italic; font-weight: normal;">Sin seleccionar</span>
+        </h3>
+        <!-- Search bar (full width) -->
+        <div class="search-input-wrap" style="width: 100%; margin: 0;">
           <span class="search-icon">🔍</span>
-          <input class="search-input" id="search-input" type="text" placeholder="Buscar en lista de precios…"
+          <input class="search-input" id="search-input" type="text" placeholder="Buscar items…"
             oninput="renderSearchResults()">
         </div>
         <div class="group-select-dropdown" id="group-select-dropdown" style="position: relative; margin-top: 10px; z-index: 10;">
@@ -1999,61 +1841,11 @@
         <h3>Descartar cambios</h3><button class="modal-close" onclick="closeModal('mo-discard')">✕</button>
       </div>
       <div class="modal-body">
-        <div class="warn-box">Tenés cambios sin guardar o productos cargados. Si continuás, se descartarán todos los cambios y se limpiará por completo el pedido actual.
+        <div class="warn-box">Tenés cambios sin guardar o items cargados. Si continuás, se descartarán todos los cambios y se limpiará por completo el pedido actual.
         </div>
       </div>
       <div class="modal-footer"><button class="btn-sec" onclick="closeModal('mo-discard')">Seguir
           editando</button><button class="btn-d" onclick="discardAndClear()">Descartar y limpiar</button></div>
-    </div>
-  </div>
-
-  <!-- Modal: CONFIRMAR PEDIDO -->
-  <div class="mo-overlay" id="mo-conf" onclick="closeMoBg(event,'mo-conf')">
-    <div class="modal" style="width:460px">
-      <div class="modal-hdr">
-        <h3>✓ Confirmar Pedido</h3>
-        <button class="modal-close" onclick="closeModal('mo-conf')">✕</button>
-      </div>
-      <div class="modal-body">
-        <div class="sum-box" id="conf-rows"></div>
-        <div style="margin-bottom:10px">
-          <div class="flbl" style="width:auto;margin-bottom:4px;padding-top:0">Tipo de operación</div>
-          <div class="tipo-row">
-            <button class="tbtn sel" id="tb-ped" onclick="setTipo('pedido')">📋 Pedido para preparar<br><small style="font-weight:400;font-size:8px">Sin cobro ahora → va al Monitor</small></button>
-            <button class="tbtn" id="tb-dir" onclick="setTipo('directa')">⚡ Venta directa<br><small style="font-weight:400;font-size:8px">Cliente retira en el momento</small></button>
-          </div>
-        </div>
-        <div id="pago-section" style="display:none;margin-bottom:10px">
-          <div class="flbl" style="width:auto;margin-bottom:4px;padding-top:0">Forma de pago</div>
-          <div class="pago-row">
-            <button class="pbtn sel" id="pb-cont" onclick="setPago('contado')">💵 Contado</button>
-            <button class="pbtn" disabled title="Disponible en release Canal CC" style="opacity:.35;cursor:not-allowed">📒 CC <span style="font-size:8px">(próx.)</span></button>
-            <button class="pbtn" disabled title="Disponible en release Canal CC" style="opacity:.35;cursor:not-allowed">⚖️ Mixto <span style="font-size:8px">(próx.)</span></button>
-          </div>
-          <div style="margin-top:8px">
-            <div class="flbl" style="width:auto;margin-bottom:4px;padding-top:0">Medios de pago</div>
-            <div class="mp-medio-row">
-              <button class="medio-btn sel" onclick="togMedio(this)">💵 Efectivo</button>
-              <button class="medio-btn" onclick="togMedio(this)">🏦 Transferencia</button>
-              <button class="medio-btn" onclick="togMedio(this)">💳 Débito</button>
-              <button class="medio-btn" onclick="togMedio(this)">📱 Mercado Pago</button>
-              <button class="medio-btn" onclick="togMedio(this)">🔵 Cheque</button>
-            </div>
-          </div>
-          <div style="margin-top:8px">
-            <div class="flbl" style="width:auto;margin-bottom:4px;padding-top:0">Factura</div>
-            <div class="pago-row">
-              <button class="pbtn sel" id="fact-ahora" onclick="setFactura('ahora')">🧾 Ahora<br><small style="font-weight:400;font-size:8px">Imprime / envía mail</small></button>
-              <button class="pbtn" id="fact-dif" onclick="setFactura('diferida')">🕐 Diferida<br><small style="font-weight:400;font-size:8px">Queda en Pendientes</small></button>
-            </div>
-          </div>
-        </div>
-        <div class="tot-box"><span class="tot-lbl">Total pedido</span><span class="tot-val" id="conf-total">$0</span></div>
-      </div>
-      <div class="mfoot">
-        <button class="btn btn-sec" onclick="closeModal('mo-conf')">Cancelar</button>
-        <button class="btn btn-suc" onclick="confirmarPedido()">✓ Confirmar</button>
-      </div>
     </div>
   </div>
 
@@ -2431,7 +2223,7 @@
   <div class="mo-overlay" id="mo-unidades-bultos" onclick="closeMoBg(event,'mo-unidades-bultos')">
     <div class="modal" style="width: 440px;">
       <div class="modal-hdr">
-        <h3 id="ub-modal-title">Agregar Producto</h3>
+        <h3 id="ub-modal-title">Seleccionar items</h3>
         <button class="modal-close" onclick="closeModal('mo-unidades-bultos')">✕</button>
       </div>
       <div class="modal-body" style="padding: 20px;">
@@ -2510,7 +2302,7 @@
       </div>
       <div class="modal-body" style="padding: 20px;">
         <div class="warn-box" style="margin-bottom: 0;">
-          Ya tenés productos cargados en el pedido actual. Si continuás, se perderán estos productos y se cargarán los del pedido seleccionado. ¿Deseás continuar?
+          Ya tenés items cargados en el pedido actual. Si continuás, se perderán estos items y se cargarán los del pedido seleccionado. ¿Deseás continuar?
         </div>
       </div>
       <div class="modal-footer" style="padding: 14px 24px; border-top: 1px solid var(--g100); display: flex; justify-content: flex-end; gap: 12px;">
@@ -2550,10 +2342,10 @@
 
     // Simula clientes registrados en la plataforma
     const CLIENTES = [
-      { name: 'Heladería Palermo', cuit: '27-28901234-5', locs: ['Siempreviva 742, Córdoba'], vendedor: 'López, P.', zona: 'Norte', origen: 'propio', pago: 'cc', listaPrecio: 'Lista Mayorista A' },
-      { name: 'Distribuidora Sol', cuit: '20-31456789-4', locs: ['Av. Colón 500, Córdoba', 'Bv. San Juan 1100, Córdoba'], vendedor: 'García, M.', zona: 'Centro', origen: 'propio', pago: 'contado', listaPrecio: 'Lista Mayorista B' },
-      { name: 'Kiosco Central', cuit: '30-40123456-7', locs: ['Bv. San Juan 1100, Córdoba', 'Av. Colón 900, Córdoba'], vendedor: 'Fernández, R.', zona: 'Sur', origen: 'propio', pago: 'cc', listaPrecio: 'Lista Mayorista A' },
-      { name: 'Mayorista Norte', cuit: '30-55555555-8', locs: ['Av. Vélez 300, Córdoba'], vendedor: 'García, M.', zona: 'Norte', origen: 'conquer', pago: 'contado', listaPrecio: 'Lista Mayorista C' }
+      { name: 'Heladería Palermo', cuit: '27-28901234-5', locs: ['Siempreviva 742, Córdoba'], vendedor: 'López, P.', zona: 'Norte', origen: 'propio', pago: 'cc', listaPrecio: 'Lista Mayorista A', canal: 'Mayorista', subcanal: 'Store', saldoCC: 125000 },
+      { name: 'Distribuidora Sol', cuit: '20-31456789-4', locs: ['Av. Colón 500, Córdoba', 'Bv. San Juan 1100, Córdoba'], vendedor: 'García, M.', zona: 'Centro', origen: 'propio', pago: 'contado', listaPrecio: 'Lista Mayorista B', canal: 'Mayorista', subcanal: 'Gastronómico', saldoCC: 0 },
+      { name: 'Kiosco Central', cuit: '30-40123456-7', locs: ['Bv. San Juan 1100, Córdoba', 'Av. Colón 900, Córdoba'], vendedor: 'Fernández, R.', zona: 'Sur', origen: 'propio', pago: 'cc', listaPrecio: 'Lista Mayorista A', canal: 'Minorista', subcanal: 'Express', saldoCC: 45000 },
+      { name: 'Mayorista Norte', cuit: '30-55555555-8', locs: ['Av. Vélez 300, Córdoba'], vendedor: 'García, M.', zona: 'Norte', origen: 'conquer', pago: 'contado', listaPrecio: 'Lista Mayorista C', canal: 'Mayorista', subcanal: 'Store', saldoCC: 235000 }
     ];
 
     // Simula pedidos anteriores para mostrar historial
@@ -2721,7 +2513,10 @@
       zona: PEDIDO_ORIGINAL.zona,
       origen: PEDIDO_ORIGINAL.origen,
       pago: PEDIDO_ORIGINAL.pago,
-      listaPrecio: PEDIDO_ORIGINAL.listaPrecio
+      listaPrecio: PEDIDO_ORIGINAL.listaPrecio,
+      canal: CLIENTES.find(c => c.name === PEDIDO_ORIGINAL.cliente)?.canal || '',
+      subcanal: CLIENTES.find(c => c.name === PEDIDO_ORIGINAL.cliente)?.subcanal || '',
+      saldoCC: CLIENTES.find(c => c.name === PEDIDO_ORIGINAL.cliente)?.saldoCC || 0
     };
     // Working copy of items: {n, q, p, kg_u, stock, _orig_q (null=added), _deleted}
     let items = PEDIDO_ORIGINAL.items.map(i => ({ ...i, _orig_q: i.q, _deleted: false }));
@@ -2745,7 +2540,7 @@
 
       ubProduct = prod;
 
-      document.getElementById('ub-modal-title').textContent = `Agregar/Modificar ${prod.n}`;
+      document.getElementById('ub-modal-title').textContent = 'Seleccionar items';
       document.getElementById('ub-modal-emoji').textContent = prod.emoji || '📦';
       document.getElementById('ub-modal-prod-name').textContent = prod.n;
       const stockText = prod.stock ? `${prod.stockQty * prod.packSize} unidades` : 'Sin stock';
@@ -2959,8 +2754,9 @@
         document.getElementById('m-loc').textContent = currentClient.loc;
         document.getElementById('m-vendedor').textContent = currentClient.vendedor;
         const extraParts = [currentClient.zona];
-        if (currentClient.origen === 'conquer') extraParts.push('Conquer');
-        if (currentClient.pago === 'contado') extraParts.push('Contado');
+        if (currentClient.saldoCC !== undefined && currentClient.cliente) {
+          extraParts.push('Saldo CC: $' + currentClient.saldoCC.toLocaleString('es-AR'));
+        }
         document.getElementById('m-extra').textContent = extraParts.join(' · ');
         document.getElementById('m-listaprecio').textContent = currentClient.listaPrecio || 'Sin asignar';
 
@@ -3112,7 +2908,10 @@
         zona: '',
         origen: '',
         pago: '',
-        listaPrecio: ''
+        listaPrecio: '',
+        canal: '',
+        subcanal: '',
+        saldoCC: 0
       };
       items = [];
       markUnsaved();
@@ -3207,6 +3006,9 @@
         currentClient.origen = cli.origen;
         currentClient.pago = cli.pago;
         currentClient.listaPrecio = cli.listaPrecio;
+        currentClient.canal = cli.canal || 'Mayorista';
+        currentClient.subcanal = cli.subcanal || 'Store';
+        currentClient.saldoCC = cli.saldoCC || 0;
 
         markUnsaved();
         renderClientInfo();
@@ -3507,7 +3309,10 @@
         zona: locZona,
         origen: 'propio',
         pago: pago,
-        listaPrecio: listaPrecio
+        listaPrecio: listaPrecio,
+        canal: categoria === 'mayorista' ? 'Mayorista' : (categoria === 'minorista' ? 'Minorista' : 'Proveedores'),
+        subcanal: subcanal === 'gastro' ? 'Gastronómico' : (subcanal === 'store' ? 'Store' : 'Express'),
+        saldoCC: 0
       };
 
       CLIENTES.push(nuevoCli);
@@ -3685,80 +3490,10 @@
       posTipo = 'pedido';
       posPago = 'contado';
       posFactura = 'ahora';
-      
-      const pedBtn = document.getElementById('tb-ped');
-      const dirBtn = document.getElementById('tb-dir');
-      if (pedBtn) pedBtn.classList.add('sel');
-      if (dirBtn) dirBtn.classList.remove('sel');
-      
-      const pagoSec = document.getElementById('pago-section');
-      if (pagoSec) pagoSec.style.display = 'none';
-      
-      const contBtn = document.getElementById('pb-cont');
-      if (contBtn) contBtn.classList.add('sel');
-      
-      const factAhora = document.getElementById('fact-ahora');
-      const factDif = document.getElementById('fact-dif');
-      if (factAhora) factAhora.classList.add('sel');
-      if (factDif) factDif.classList.remove('sel');
-
-      // Reset payment media select states
-      const mediaBtns = document.querySelectorAll('#mo-conf .medio-btn');
-      mediaBtns.forEach((btn, idx) => {
-        if (idx === 0) { // Efectivo default sel
-          btn.classList.add('sel');
-        } else {
-          btn.classList.remove('sel');
-        }
-      });
-
-      // Build summary
-      const activeItems = items.filter(i => i.q > 0);
-      let html = activeItems.map(it => {
-        const prod = CATALOGO.find(p => p.n === it.n);
-        const displayName = it.isBulto ? `${it.n} [Bulto]` : `${it.n} [Caja]`;
-        const qtyText = it.isBulto 
-          ? `${it.q} b (${6 * it.q} cajas)` 
-          : `${it.q} cajas`;
-        const priceText = it.isBulto 
-          ? `$${it.p.toLocaleString('es-AR')} c/b` 
-          : `$${it.p.toLocaleString('es-AR')} c/c`;
-        return `<div class="sum-row"><span>${displayName}</span><span>${qtyText} · ${priceText} = $${(it.q * it.p).toLocaleString('es-AR')}</span></div>`;
-      }).join('');
-      const totalAmt = activeItems.reduce((s, i) => s + i.q * i.p, 0);
-      html += `<div class="sum-row"><span>Impuestos (21%)</span><span>$${(totalAmt * 0.21).toLocaleString('es-AR')}</span></div>`;
-      html += `<div class="sum-row bold"><span>Total</span><span>$${totalAmt.toLocaleString('es-AR')}</span></div>`;
-      document.getElementById('conf-rows').innerHTML = html;
-      document.getElementById('conf-total').textContent = `$${totalAmt.toLocaleString('es-AR')}`;
-      
-      openModal('mo-conf');
-    }
-
-    function setTipo(t) {
-      posTipo = t;
-      document.getElementById('tb-ped').classList.toggle('sel', t === 'pedido');
-      document.getElementById('tb-dir').classList.toggle('sel', t === 'directa');
-      document.getElementById('pago-section').style.display = t === 'directa' ? 'block' : 'none';
-    }
-
-    function setPago(p) {
-      posPago = p;
-      document.getElementById('pb-cont').classList.toggle('sel', p === 'contado');
-    }
-
-    function setFactura(f) {
-      posFactura = f;
-      document.getElementById('fact-ahora').classList.toggle('sel', f === 'ahora');
-      document.getElementById('fact-dif').classList.toggle('sel', f === 'diferida');
-    }
-
-    function togMedio(btn) {
-      btn.classList.toggle('sel');
+      confirmarPedido();
     }
 
     function confirmarPedido() {
-      closeModal('mo-conf');
-      
       // log all changes
       const changed = items.filter(i => i._orig_q !== null && i.q !== i._orig_q);
       const added = items.filter(i => i._orig_q === null);
@@ -3791,7 +3526,7 @@
       document.getElementById('ok-title').textContent = isDirect ? '¡Venta directa registrada!' : '¡Pedido confirmado!';
       document.getElementById('ok-desc').textContent = isDirect 
         ? 'Venta registrada. Stock descontado. Comprobante generado.' 
-        : (wasNew ? 'Pedido pasó a Preparación y fue enviado al Monitor.' : 'Cambios guardados en el pedido.');
+        : (wasNew ? 'Pedido fue enviado al Monitor.' : 'Cambios guardados en el pedido.');
       
       // format order number
       const orderNum = PEDIDO_ORIGINAL.num || '#0043';
@@ -3800,7 +3535,7 @@
       
       document.getElementById('ok-sub').textContent = isDirect 
         ? 'Estado: Entregado · Remito generado' 
-        : 'Estado: En Preparación · Enviado al Monitor';
+        : 'Estado: Nuevo · Enviado al Monitor';
       
       openModal('mo-ok');
       
@@ -3828,7 +3563,10 @@
         zona: '',
         origen: '',
         pago: '',
-        listaPrecio: ''
+        listaPrecio: '',
+        canal: '',
+        subcanal: '',
+        saldoCC: 0
       };
       
       // 2. Reset items
@@ -3942,16 +3680,20 @@
 
     function renderSearchResults() {
       const searchInput = document.getElementById('search-input');
+      const pricingInfoEl = document.getElementById('client-pricing-info');
       if (!currentClient.cliente || !currentClient.loc) {
         if (searchInput) {
           searchInput.disabled = true;
           searchInput.placeholder = 'Seleccione cliente/locación primero...';
           searchInput.value = '';
         }
-        document.getElementById('search-info').innerHTML = 'Lista: <span style="color: var(--g400); font-style: italic;">Sin seleccionar</span>';
+        if (pricingInfoEl) {
+          pricingInfoEl.innerHTML = '<span style="color: var(--g400); font-style: italic; font-weight: normal;">Sin seleccionar</span>';
+        }
+        document.getElementById('search-info').innerHTML = '';
         document.getElementById('search-results').innerHTML = `
       <div class="empty-search" style="padding: 30px 15px; font-weight: 500; color: var(--amber); background: var(--amber-s); border-radius: var(--r); border: 1.5px dashed rgba(186,117,23,0.3); margin: 10px; font-size: 13px; line-height: 1.4; text-align: center;">
-        ⚠️ Seleccione un cliente y una locación para poder visualizar la lista de precios y agregar productos.
+        ⚠️ Seleccione un cliente y una locación para poder visualizar la lista de precios y agregar items.
       </div>
     `;
         return;
@@ -3959,7 +3701,14 @@
 
       if (searchInput) {
         searchInput.disabled = false;
-        searchInput.placeholder = 'Buscar en lista de precios…';
+        searchInput.placeholder = 'Buscar items…';
+      }
+
+      if (pricingInfoEl) {
+        const canalStr = currentClient.canal || 'Mayorista';
+        const subcanalStr = currentClient.subcanal || 'Store';
+        const listaStr = currentClient.listaPrecio || 'Sin asignar';
+        pricingInfoEl.innerHTML = `${canalStr} · ${subcanalStr} · <strong style="color: var(--accent); font-weight: 700;">${listaStr}</strong>`;
       }
 
       const q = document.getElementById('search-input').value.toLowerCase().trim();
@@ -3975,10 +3724,10 @@
       });
 
       document.getElementById('search-info').innerHTML =
-        `Lista: <strong style="color: var(--accent); font-weight: 700; font-size: 13px; background: var(--accent-s); padding: 2px 8px; border-radius: 4px; display: inline-block; vertical-align: middle;">${currentClient.listaPrecio}</strong> · <span style="font-weight: 500; color: var(--g600);">${filtered.length} producto${filtered.length !== 1 ? 's' : ''} encontrado${filtered.length !== 1 ? 's' : ''}</span>`;
+        `<span style="font-weight: 500; color: var(--g600);">${filtered.length} item${filtered.length !== 1 ? 's' : ''} encontrado${filtered.length !== 1 ? 's' : ''}</span>`;
 
       if (!filtered.length) {
-        document.getElementById('search-results').innerHTML = `<div class="empty-search">No hay productos que coincidan<br>con tu búsqueda en esta lista.</div>`;
+        document.getElementById('search-results').innerHTML = `<div class="empty-search">No hay items que coincidan<br>con tu búsqueda en esta lista.</div>`;
         return;
       }
 
